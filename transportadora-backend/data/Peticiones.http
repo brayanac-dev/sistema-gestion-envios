@@ -1,0 +1,288 @@
+// Agregue a este archivo todas y cada una de las peticiones HTTP que se requieren para pruebas
+// de lo contrario se utilizará uno por defecto con todas las peticiones de pruebas necesarias.
+// Si su archivo de pruebas no está completo, también se utilizará  el archivo por defecto.
+
+
+### Tenga en cuenta que debe asignar el puerto correcto de salida
+
+@url = http://localhost:7070
+
+### listar los estados de los envíos
+GET {{url}}/envio/estados
+
+// ---------------------- CRUD DE CLIENTES ----------------------
+
+### agregar un cliente con ID conocido
+POST {{url}}/cliente
+Content-Type: application/json; charset=utf-8
+
+{
+    "ciudad": "CHIQUINQUIRA BOYACA",
+      "direccion": "Cra 3 #12 -94",
+      "id": "A33945",
+      "telefono": "3147788232",
+      "nombre": "Sandra Milena Acevedo Orozco"
+}
+
+### agregar un cliente con ID desconocido
+POST {{url}}/cliente
+Content-Type: application/json; charset=utf-8
+
+{
+    "nombre": "Soffia Castañeda",
+    "direccion": "fatima cra 4 #12 - 84 ",
+    "telefono": "3817361537",
+    "ciudad": "Manizales"
+}
+
+### listar todos los cliente registrados
+GET {{url}}/cliente
+
+### Buscar un cliente dado su índice
+GET {{url}}/cliente/indice/0
+
+### Buscar un cliente dado su ID
+GET {{url}}/cliente/id/ZODPV
+
+### Conteo de registro de clientes
+GET {{url}}/cliente/conteo
+Content-Type: application/json; charset=utf-8
+
+### Buscar por ID y actualizar algunos o todos los datos de un cliente
+PATCH {{url}}/cliente/MC4TN
+Content-Type: application/json; charset=utf-8
+
+{
+
+  "id": "1N5CW",
+  
+}
+
+### Eliminar un cliente dado su ID
+DELETE {{url}}/cliente/HHW35
+
+// ---------------------- CRUD DE MERCANCÍAS ----------------------
+
+### agregar mercancía (para mercancía, el ID se autogenera siempre)
+POST {{url}}/mercancia
+Content-Type: application/json; charset=utf-8
+
+{
+    "contenido": "Bicicleta",
+    "ancho": 1,
+    "alto": 0.5,
+    "largo": 0.5,
+    "fechaHoraIngreso": "2024-11-09T10:00",
+    "fechaHoraSalida": "2024-11-11T11:00",
+    "bodega": "Bodegas Bardillo",
+    "cliente":"HHW35"
+}
+
+### listar todas las mercancías registradas en depósito
+GET {{url}}/mercancia
+
+### Buscar una mercancía dado su índice
+GET {{url}}/mercancia/indice/2
+
+### Buscar una mercancía dado su ID
+GET {{url}}/mercancia/id/G8CZ6
+
+### Conteo de registro de mercancias
+GET {{url}}/mercancia/conteo
+Content-Type: application/json; charset=utf-8
+
+### Buscar por ID y actualizar algunos o todos los datos de una mercancía en depósito
+PATCH {{url}}/mercancia/HPHETFWY
+Content-Type: application/json; charset=utf-8
+
+{
+    "remitente": "A53714",
+    "destinatario": "5CN5Y"
+    
+}
+
+### Eliminar una mercancía dado su ID
+DELETE {{url}}/mercancia/2VAACD8H
+
+// ---------------------- CRUD DE PAQUETES ----------------------
+
+### agregar paquete (para envíos, el nroGuia y el 1er estado se generan automáticamente)
+//Peso en kg
+POST {{url}}/paquete
+Content-Type: application/json; charset=utf-8
+
+{
+  "nroGuia": "81737475",
+  "peso": 10000 ,
+  "fragil": true,
+  "contenido": "Silla Gamer",
+  "valorDeclarado": 2000000,
+  "remitente":"A33945",
+  "destinatario":"A53714",
+  "estados":[
+    {
+      "estado": "EN_PREPARACION",
+      "fechaHora": "2024-10-10T12:00"
+    },
+    {
+      "estado": "RECIBIDO",
+      "fechaHora": "2024-10-16T14:00"
+    }
+  ]
+}
+
+### listar todos los paquetes
+GET {{url}}/paquete
+
+### Buscar un paquete dado su índice
+GET {{url}}/paquete/indice/0
+
+
+### Buscar un paquete dado su número de guía
+GET {{url}}/paquete/id/V3CD3NA8
+
+### Actualizar un paquete por nroGuia ingresado
+PATCH {{url}}/paquete/81737475
+Content-Type: application/json; charset=utf-8
+
+{
+    "peso":10
+    
+}
+
+### Conteo de registro de paquetes
+GET {{url}}/paquete/conteo
+Content-Type: application/json; charset=utf-8
+
+### Eliminar un paquete dado su nroGuia
+DELETE {{url}}/paquete/81737475
+
+
+// ---------------------- CRUD DE BULTOS ----------------------
+
+### agregar bulto
+//Peso en kilos
+POST {{url}}/bulto
+Content-Type: application/json; charset=utf-8
+
+{
+  "peso": 30 ,
+  "fragil": false,
+  "contenido": "Moras",
+  "valorDeclarado": 300000,
+  "remitente":"A53714",
+  "destinatario":"N8UKZ",
+}
+
+### listar todos los bultos
+GET {{url}}/bulto
+
+### Buscar un bulto dado su índice
+GET {{url}}/bulto/indice/1
+
+### Actualizar un bulto por nroGuia ingresado
+PATCH {{url}}/bulto/OI8FVDSA
+Content-Type: application/json; charset=utf-8
+
+{
+    "contenido": "Aire",
+    
+}
+
+
+### Buscar un bulto dado su número de guía
+GET {{url}}/bulto/id/OI8FVDSA
+
+### Conteo de registro de bultos
+GET {{url}}/bulto/conteo
+Content-Type: application/json; charset=utf-8
+
+### Eliminar un bulto dado su nroGuia
+DELETE {{url}}/bulto/5YF56GXY
+
+// ---------------------- CRUD DE CAJAS ----------------------
+
+### agregar caja
+//Peso en kilos
+//medidas en metros
+POST {{url}}/caja
+Content-Type: application/json; charset=utf-8
+
+{
+  "ancho": 0.5,
+  "alto": 1.7,
+  "largo": 0.4,
+  "peso": 55 ,
+  "fragil": true,
+  "contenido": "Persona",
+  "valorDeclarado": 2000000,
+  "remitente":"A53714",
+  "destinatario":"5CN5Y",
+}
+
+### listar todas las cajas
+GET {{url}}/caja
+
+### Buscar una caja dado su índice
+GET {{url}}/caja/indice/0
+
+
+### Buscar una caja dado su número de guía
+GET {{url}}/caja/id/6OXHPYUV
+
+### Actualizar una caja por nroGuia ingresado
+PATCH {{url}}/caja/6OXHPYUV
+Content-Type: application/json; charset=utf-8
+
+{
+    "remitente": "5CN5Y",
+    "destinatario": "A53714"
+}
+
+### Conteo de registro de cajas
+GET {{url}}/caja/conteo
+Content-Type: application/json; charset=utf-8
+
+### Eliminar una caja dado su nroGuia
+DELETE {{url}}/caja/HY2X18QB
+
+// ---------------------- CRUD DE SOBRES ----------------------
+
+### agregar sobre
+POST {{url}}/sobre
+Content-Type: application/json; charset=utf-8
+
+{
+  "valorDeclarado" :"10",
+  "remitente":"TKPCP",
+  "destinatario":"Z9V77",
+}
+
+### listar todos los sobres
+GET {{url}}/sobre
+
+### Buscar un sobre dado su índice
+GET {{url}}/sobre/indice/0
+
+
+### Buscar un sobre dado su número de guía
+GET {{url}}/sobre/id/F84MKCPN
+
+### Actualizar un sobre por nroGuia ingresado
+PATCH {{url}}/sobre/JSJ881ER
+Content-Type: application/json; charset=utf-8
+
+{
+    "valorDeclarado":0,
+    
+}
+
+### Conteo de registro de sobres
+GET {{url}}/sobre/conteo
+Content-Type: application/json; charset=utf-8
+
+### Eliminar un sobre dado su nroGuia
+DELETE {{url}}/sobre/HY2X18QB
+
+
+

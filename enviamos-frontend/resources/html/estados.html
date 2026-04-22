@@ -1,0 +1,38 @@
+<div id="inicio-estados" class="mb-5">
+  <div class="row mx-3 justify-content-center">
+    <div class="row mx-1 my-2">
+      <div>
+        <h5>Estados de Envío</h5>
+      </div>
+    </div>
+    <div class="row mx-3">
+      <div class="col-md-3">
+        <label for="fechaHora" class="form-label my-0">Fecha y Hora</label>
+        <input type="datetime-local" class="form-control" id="fechaHora" name="fechaHora" disabled />
+      </div>
+      <div class="col-md-4">
+        <label for="tipoEnvio" class="form-label my-0">Tipo de Envío</label>
+        <select class="form-select" id="tipoEnvio" name="tipoEnvio">
+          <option value="error">Seleccione Envio</option>
+          <option value="bulto">Bulto</option>
+          <option value="sobre">Sobre</option>
+          <option value="paquete">Paquete</option>
+          <option value="caja">Caja</option>
+        </select>
+      </div>
+      <div class="col-md-2">
+        <label for="nroGuia" class="form-label my-0">Número de Guía</label>
+        <input type="text" class="form-control" id="nroGuia" name="nroGuia" value="" />
+      </div>
+      <div class="col-md-2">
+        <button type="submit" id="consultar" class="btn btn-primary my-4">Consultar Envio</button>
+      </div>
+    </div>
+    <div id="div-tabla" class="mb-3" style="display: none">
+      <div class="rounded bg-body-secondary w-auto p-3">
+        <div id="info-tabla"></div>
+        <div id="table-container" style="display: none" class="mb-3 my-3"></div>
+      </div>
+    </div>
+  </div>
+</div>

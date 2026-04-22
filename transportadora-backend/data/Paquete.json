@@ -1,0 +1,29 @@
+[{
+  "contenido": "Peluche",
+  "tipo": "Paquete",
+  "costo": 30000,
+  "nroGuia": "PNMIVG3F",
+  "peso": 1,
+  "fragil": true,
+  "valorDeclarado": 1000000,
+  "remitente": {
+    "ciudad": "MANIZALES CALDAS",
+    "direccion": "fatima cra 4 #12 - 84 ",
+    "id": "1N5CW",
+    "telefono": "3817361537",
+    "nombre": "Soffia Castañeda"
+  },
+  "id": "PNMIVG3F",
+  "estados": [{
+    "estado": "RECIBIDO",
+    "fechaHora": "2024-10-28T10:16",
+    "id": "1782979729"
+  }],
+  "destinatario": {
+    "ciudad": "CALI VALLE DEL CAUCA",
+    "direccion": "Calle 72374",
+    "id": "N8UKZ",
+    "telefono": "3045731108",
+    "nombre": "Nataly Espinosa Henao"
+  }
+}]

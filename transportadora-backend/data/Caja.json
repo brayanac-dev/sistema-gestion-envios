@@ -1,0 +1,45 @@
+[{
+  "contenido": "Nevera",
+  "tipo": "Caja",
+  "volumen": 0.27,
+  "costo": 35000,
+  "nroGuia": "6OXHPYUV",
+  "peso": 50,
+  "remitente": {
+    "ciudad": "CALI VALLE DEL CAUCA",
+    "direccion": "Calle 72374",
+    "id": "N8UKZ",
+    "telefono": "3045731108",
+    "nombre": "Nataly Espinosa Henao"
+  },
+  "alto": 1.8,
+  "estados": [
+    {
+      "estado": "RECIBIDO",
+      "fechaHora": "2024-10-28T10:31:34",
+      "id": "138406351"
+    },
+    {
+      "estado": "EN_PREPARACION",
+      "fechaHora": "2024-12-06T22:27",
+      "id": "1115676922"
+    },
+    {
+      "estado": "ENVIADO",
+      "fechaHora": "2024-12-06T22:27",
+      "id": "86803253"
+    }
+  ],
+  "destinatario": {
+    "ciudad": "MANIZALES CALDAS",
+    "direccion": "Calle 300 - 45 08",
+    "id": "ZODPV",
+    "telefono": "3115817232",
+    "nombre": "Joaquin Bermudes Murcia"
+  },
+  "ancho": 0.5,
+  "fragil": true,
+  "valorDeclarado": 2000000,
+  "largo": 0.3,
+  "id": "6OXHPYUV"
+}]

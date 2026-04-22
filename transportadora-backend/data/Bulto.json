@@ -1,0 +1,102 @@
+[
+  {
+    "contenido": "Cemento",
+    "tipo": "Bulto",
+    "costo": 50000,
+    "nroGuia": "UIFYT0BQ",
+    "peso": 50,
+    "fragil": false,
+    "remitente": {
+      "ciudad": "CHINCHINA CALDAS",
+      "direccion": "Cra 3 #12 -94",
+      "id": "A53714",
+      "telefono": "3116811589",
+      "nombre": "Brayan Steven Peña Acevedo"
+    },
+    "valorDeclarado": 100000,
+    "id": "UIFYT0BQ",
+    "destinatario": {
+      "ciudad": "MANIZALES CALDAS",
+      "direccion": "Calle 68 #37-15",
+      "id": "5CN5Y",
+      "telefono": "3108949593",
+      "nombre": "Juan Pablo Matis Buitrago"
+    },
+    "estados": [
+      {
+        "estado": "RECIBIDO",
+        "fechaHora": "2024-10-28T10:25:23",
+        "id": "1281329829"
+      },
+      {
+        "estado": "EN_PREPARACION",
+        "fechaHora": "2024-12-06T23:56",
+        "id": "595317491"
+      },
+      {
+        "estado": "ENVIADO",
+        "fechaHora": "2024-12-06T23:56",
+        "id": "1225262084"
+      },
+      {
+        "estado": "EN_CAMINO",
+        "fechaHora": "2024-12-07T00:00",
+        "id": "2043969442"
+      },
+      {
+        "estado": "EXTRAVIADO",
+        "fechaHora": "2024-12-07T00:02",
+        "id": "75601492"
+      },
+      {
+        "estado": "REENVIADO",
+        "fechaHora": "2024-12-07T00:02",
+        "id": "1129654641"
+      },
+      {
+        "estado": "EN_CAMINO",
+        "fechaHora": "2024-12-07T00:02",
+        "id": "1302150995"
+      },
+      {
+        "estado": "ENTREGADO",
+        "fechaHora": "2024-12-07T00:03",
+        "id": "953366657"
+      },
+      {
+        "estado": "DEVUELTO",
+        "fechaHora": "2024-12-07T00:03",
+        "id": "533715867"
+      }
+    ]
+  },
+  {
+    "contenido": "Cafe en Grano",
+    "tipo": "Bulto",
+    "costo": 25000,
+    "nroGuia": "0PNSI6IB",
+    "peso": 25,
+    "fragil": false,
+    "remitente": {
+      "ciudad": "MANIZALES CALDAS",
+      "direccion": "Calle 68 #37-15",
+      "id": "5CN5Y",
+      "telefono": "3108949593",
+      "nombre": "Juan Pablo Matis Buitrago"
+    },
+    "valorDeclarado": 200000,
+    "id": "0PNSI6IB",
+    "destinatario": {
+      "ciudad": "CHINCHINA CALDAS",
+      "direccion": "Cra 3 #12 -94",
+      "id": "A53714",
+      "telefono": "3116811589",
+      "nombre": "Brayan Steven Peña Acevedo"
+    },
+    "estados": [{
+      "estado": "RECIBIDO",
+      "fechaHora": "2024-10-28T10:26:19",
+      "id": "846637759"
+    }]
+  }
+]

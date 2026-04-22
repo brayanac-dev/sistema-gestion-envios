@@ -1,0 +1,62 @@
+[
+  {
+    "cliente": {
+      "ciudad": "CALI VALLE DEL CAUCA",
+      "direccion": "Calle 72374",
+      "id": "N8UKZ",
+      "telefono": "3045731108",
+      "nombre": "Nataly Espinosa Henao"
+    },
+    "contenido": "Mesa",
+    "volumen": 6,
+    "costo": 240000,
+    "fechaHoraSalida": "2024-04-24T16:00",
+    "ancho": 2.4,
+    "dias": 4,
+    "largo": 1,
+    "alto": 2.5,
+    "id": "YX5BG28R",
+    "bodega": "Agusti Torello Mata",
+    "fechaHoraIngreso": "2024-04-20T10:00"
+  },
+  {
+    "cliente": {
+      "ciudad": "CHINCHINA CALDAS",
+      "direccion": "Cra 3 #12 -94",
+      "id": "A53714",
+      "telefono": "3116811589",
+      "nombre": "Brayan Steven Peña Acevedo"
+    },
+    "contenido": "Escritorio",
+    "volumen": 6,
+    "costo": 1440000,
+    "fechaHoraSalida": "2024-11-09T16:00",
+    "ancho": 1,
+    "dias": 24,
+    "largo": 3,
+    "alto": 2,
+    "id": "GZ1QPQGD",
+    "bodega": "La Caja Fuerte",
+    "fechaHoraIngreso": "2024-10-16T10:00"
+  },
+  {
+    "cliente": {
+      "ciudad": "MANIZALES CALDAS",
+      "direccion": "Calle 68 #37-15",
+      "id": "5CN5Y",
+      "telefono": "3108949593",
+      "nombre": "Juan Pablo Matis Buitrago"
+    },
+    "contenido": "Piano",
+    "volumen": 1,
+    "costo": 80000,
+    "fechaHoraSalida": "2024-11-23T23:03",
+    "ancho": 1,
+    "dias": 8,
+    "largo": 0.5,
+    "alto": 2,
+    "id": "6H41NEUV",
+    "bodega": "La Bodega de Juan",
+    "fechaHoraIngreso": "2024-11-15T21:59"
+  }
+]

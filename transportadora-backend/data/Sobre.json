@@ -1,0 +1,113 @@
+[
+  {
+    "contenido": "documentos",
+    "tipo": "Sobre",
+    "costo": 2860,
+    "nroGuia": "GBAV2HLY",
+    "peso": 0,
+    "fragil": false,
+    "remitente": {
+      "ciudad": "CHIQUINQUIRA BOYACA",
+      "direccion": "Cra 3 #12 -94",
+      "id": "A33945",
+      "telefono": "3147788232",
+      "nombre": "Sandra Milena Acevedo Orozco"
+    },
+    "valorDeclarado": 0,
+    "id": "GBAV2HLY",
+    "certificado": true,
+    "estados": [
+      {
+        "estado": "RECIBIDO",
+        "fechaHora": "2024-11-21T09:49:49",
+        "id": "988484703"
+      }
+    ],
+    "destinatario": {
+      "ciudad": "CHINCHINA CALDAS",
+      "direccion": "Calle 9 - 53",
+      "id": "HHW35",
+      "telefono": "3127462512",
+      "nombre": "Ruben Dario Acevedo Orozco"
+    }
+  },
+  {
+    "contenido": "Carta",
+    "tipo": "Sobre",
+    "costo": 2860,
+    "nroGuia": "SD9XZ4F5",
+    "peso": 0,
+    "fragil": false,
+    "remitente": {
+      "ciudad": "MANIZALES CALDAS",
+      "direccion": "Calle 68 #37-15",
+      "id": "5CN5Y",
+      "telefono": "3108949593",
+      "nombre": "Juan Pablo Matis Buitrago"
+    },
+    "valorDeclarado": 0,
+    "id": "SD9XZ4F5",
+    "certificado": true,
+    "estados": [
+      {
+        "estado": "RECIBIDO",
+        "fechaHora": "2024-11-23T09:41:22",
+        "id": "1746421478"
+      }
+    ],
+    "destinatario": {
+      "ciudad": "CHINCHINA CALDAS",
+      "direccion": "Cra 3 #12 -94",
+      "id": "A53714",
+      "telefono": "3116811589",
+      "nombre": "Brayan Steven Peña Acevedo"
+    }
+  },
+  {
+    "contenido": "Nada",
+    "tipo": "Sobre",
+    "costo": 2600,
+    "nroGuia": "IXK3OA32",
+    "peso": 0,
+    "fragil": false,
+    "remitente": {
+      "ciudad": "CALI VALLE DEL CAUCA",
+      "direccion": "Calle 72374",
+      "id": "N8UKZ",
+      "telefono": "3045731108",
+      "nombre": "Nataly Espinosa Henao"
+    },
+    "valorDeclarado": 0,
+    "id": "IXK3OA32",
+    "certificado": false,
+    "estados": [
+      {
+        "estado": "RECIBIDO",
+        "fechaHora": "2024-11-23T16:38:52",
+        "id": "805217417"
+      },
+      {
+        "estado": "EN_PREPARACION",
+        "fechaHora": "2024-12-07T00:12",
+        "id": "442866751"
+      },
+      {
+        "estado": "ENVIADO",
+        "fechaHora": "2024-12-07T00:17",
+        "id": "1499295080"
+      },
+      {
+        "estado": "EN_CAMINO",
+        "fechaHora": "2024-12-07T03:17",
+        "id": "1639910436"
+      }
+    ],
+    "destinatario": {
+      "ciudad": "MANIZALES CALDAS",
+      "direccion": "fatima cra 4 #12 - 84 ",
+      "id": "1N5CW",
+      "telefono": "3817361537",
+      "nombre": "Soffia Castañeda"
+    }
+  }
+]

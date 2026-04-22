@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Enviamos</title>
+    <link rel="stylesheet" href="./resources/css/styles.css" />
+    <script defer type="module" src="./resources/js/index.mjs"></script>
+  </head>
+
+  <body class="d-flex flex-column h-100 bg-light">
+    <header>
+      <!-- 
+        el <nav> de aquí correspone a su tema preferido (https://bootswatch.com/). Realice las adataciones necesarias,
+        una de ellas, para el nav: id="main-menu"
+      -->
+      <nav id="main-menu" class="navbar navbar-expand-lg bg-light" data-bs-theme="light">
+        <div class="container-fluid">
+          <a id="app-logo" class="navbar-brand" href="">
+            <img src="./resources/assets/images/courier.png" alt="logo" width="50px"/>
+          </a>
+        </a>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarColor03" aria-controls="navbarColor03" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarColor03">
+            <ul class="navbar-nav me-auto">
+              <li class="nav-item">
+                <a class="nav-link active" href="#">Inicio
+                  <span class="visually-hidden">(current)</span>
+                </a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#">Clientes</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#">Mercancias</a>
+              </li>
+              <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle" data-bs-toggle="dropdown" href="#" role="button" aria-haspopup="true" aria-expanded="false">Envios</a>
+                <div class="dropdown-menu">
+                  <a class="dropdown-item" href="#">Paquetes</a>
+                  <a class="dropdown-item" href="#">Sobres</a>
+                  <a class="dropdown-item" href="#">Cajas</a>
+                  <a class="dropdown-item" href="#">Bultos</a>
+                </div>
+              <li class="nav-item">
+                <a class="nav-link" href="#">Estados</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#">Acerca de...</a>
+              </li>
+            </ul>
+            <ul class="navbar-nav me-5 ms-auto list-unstyled right">
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" data-bs-toggle="dropdown" href="#" role="button" aria-haspopup="true" aria-expanded="true">Usuarios</a>
+              <div class="dropdown-menu">
+                <a class="dropdown-item" href="#">Paquetes</a>
+                <a class="dropdown-item" href="#">Sobres</a>
+                <a class="dropdown-item" href="#">Cajas</a>
+                <a class="dropdown-item" href="#">Bultos</a>
+                <div class="dropdown-divider"></div>
+                <a class="dropdown-item" href="#">Cerrar sesion</a>
+              </div>
+            </li>
+          </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main role="main" class="flex-shrink-0 pt-1"></main>
+
+    <footer class="fixed-bottom">
+      <div class="container-fluid bg-dark">
+        <!-- reemplace el <p> siguiente por un pie de página de su agrado, respetando el tema de la página -->
+        <p class="text-center mb-0 py-3">© 2025 Sistema de Logística</p>
+      </div>
+    </footer>
+  </body>
+</html>

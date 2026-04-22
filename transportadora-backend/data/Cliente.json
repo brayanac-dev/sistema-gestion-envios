@@ -1,0 +1,58 @@
+[
+  {
+    "ciudad": "MANIZALES CALDAS",
+    "direccion": "Calle 68 #37-15",
+    "id": "5CN5Y",
+    "telefono": "3108949593",
+    "nombre": "Juan Pablo Matis Buitrago"
+  },
+  {
+    "ciudad": "CALI VALLE DEL CAUCA",
+    "direccion": "Calle 72374",
+    "id": "N8UKZ",
+    "telefono": "3045731108",
+    "nombre": "Nataly Espinosa Henao"
+  },
+  {
+    "ciudad": "MANIZALES CALDAS",
+    "direccion": "Calle 300 - 45 08",
+    "id": "ZODPV",
+    "telefono": "3115817232",
+    "nombre": "Joaquin Bermudes Murcia"
+  },
+  {
+    "ciudad": "CHINCHINA CALDAS",
+    "direccion": "Cra 3 #12 -94",
+    "id": "A53714",
+    "telefono": "3116811589",
+    "nombre": "Brayan Steven Peña Acevedo"
+  },
+  {
+    "ciudad": "CHINCHINA CALDAS",
+    "direccion": "Calle 9 - 53",
+    "id": "HHW35",
+    "telefono": "3127462512",
+    "nombre": "Ruben Dario Acevedo Orozco"
+  },
+  {
+    "ciudad": "CHIQUINQUIRA BOYACA",
+    "direccion": "Cra 3 #12 -94",
+    "id": "A33945",
+    "telefono": "3147788232",
+    "nombre": "Sandra Milena Acevedo Orozco"
+  },
+  {
+    "ciudad": "MANIZALES CALDAS",
+    "direccion": "fatima cra 4 #12 - 84 ",
+    "id": "1N5CW",
+    "telefono": "3817361537",
+    "nombre": "Soffia Castañeda"
+  },
+  {
+    "ciudad": "PUEBLO BELLO CESAR",
+    "direccion": "Fatima - casa 20",
+    "id": "9BNUV",
+    "telefono": "3145273645",
+    "nombre": "Yuliana Maritza"
+  }
+]
